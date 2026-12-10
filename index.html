@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stay Safe Online | Cyber Safety Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Stay Safe Online</h1>
+    <p>Simple habits that protect your accounts, your data and your friends.</p>
+    <nav>
+      <a href="#passwords">Passwords</a>
+      <a href="#phishing">Phishing</a>
+      <a href="#wifi">Public Wi-Fi</a>
+      <a href="#checker">Password Checker</a>
+      <button id="themeToggle" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="passwords">
+      <h2>Strong passwords</h2>
+      <p>A strong password is long and unique. Use at least 12 characters, mix words with numbers and symbols, and never reuse a password across sites.</p>
+      <ul>
+        <li>Use a password manager to store them.</li>
+        <li>Turn on two-factor authentication wherever possible.</li>
+        <li>Never share a password or OTP with anyone.</li>
+      </ul>
+    </section>
+
+    <section id="phishing">
+      <h2>Spotting phishing</h2>
+      <p>Phishing messages pretend to be a bank, a teacher or a company to steal your details.</p>
+      <button id="tipBtn" type="button">Show a phishing warning sign</button>
+      <p id="tipText" class="tip">Click the button to see a tip.</p>
+    </section>
+
+    <section id="wifi">
+      <h2>Public Wi-Fi</h2>
+      <p>Open Wi-Fi in cafes and airports can be watched by attackers. Avoid banking on it, check that sites use HTTPS, and use a VPN when you must connect.</p>
+    </section>
+
+    <section id="checker">
+      <h2>Password strength checker</h2>
+      <label for="pwInput">Type a sample password (not your real one):</label>
+      <input id="pwInput" type="text" placeholder="Try something...">
+      <p id="pwResult" class="result">Strength: waiting for input</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>CS181L Task 1 | Shehzil Numan | BSESS-A | 2604315</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
